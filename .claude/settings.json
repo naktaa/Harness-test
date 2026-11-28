@@ -6,8 +6,7 @@
       "Bash(git commit *)",
       "Bash(git push *)",
       "Bash(git merge *)",
-      "Bash(git rebase *)",
-      "Bash(rm *)"
+      "Bash(git rebase *)"
     ],
     "deny": [
       "Bash(git push --force *)",
@@ -16,19 +15,6 @@
       "Bash(git clean *)",
       "Read(./.env)",
       "Read(./.env.*)"
-    ]
-  },
-  "hooks": {
-    "SessionStart": [
-      {
-        "matcher": "startup|resume|clear|compact",
-        "hooks": [
-          {
-            "type": "command",
-            "command": "bash \"${CLAUDE_PROJECT_DIR}/.claude/hooks/session-status.sh\""
-          }
-        ]
-      }
     ]
   }
 }
