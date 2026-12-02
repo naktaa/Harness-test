@@ -11,7 +11,9 @@ docs/tasks/README.md        요구사항 체크 + TASK 목록·상태 (재개 �
 docs/tasks/_template.md     TASK 양식
 .claude/skills/coach/       학습용 미션 코칭 (필요할 때)
 .claude/skills/study-note/  학습 파일·README·운영 문서·시연 양식 (필요할 때)
+.claude/skills/diagnose/    버그 진단 절차 (버그·오류 때)
 .claude/agents/reviewer.md  독립 리뷰 (요청할 때)
+(계정 스킬) diagram-design  그림 생성 (요청할 때, SVG 기본 · PNG는 요청 시 Playwright 필요)
 .claude/settings.json       opusplan, git commit/push 확인, 위험 명령 차단
 ```
 
